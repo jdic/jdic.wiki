@@ -1,0 +1,94 @@
+# Table of Contents
+1. [Maintenance Types](#1-maintenance-types)
+   1. [Corrective Maintenance (CM)](#11-corrective-maintenance-cm)
+      1. [Emergency Corrective Action (ECM)](#111-emergency-corrective-action-ecm)
+      2. [Corrective Deferred Correction (DCM)](#112-corrective-deferred-correction-dcm)
+      3. [Programmed Corrective Action (PCM)](#113-programmed-corrective-action-pcm)
+      4. [Corrective Reactive Corrective (RCM)](#114-corrective-reactive-corrective-rcm)
+   2. [Preventive Maintenance (PM)](#12-preventive-maintenance-pm)
+      1. [Planned Preventive Maintenance (PPM)](#121-planned-preventive-maintenance-ppm)
+      2. [Preventive Maintenance of Opportunity (MPO)](#122-preventive-maintenance-of-opportunity-mpo)
+      3. [Condition Based Preventive Maintenance (CBM)](#123-condition-based-preventive-maintenance-cbm)
+      4. [Preventive Predictive Maintenance (PdM)](#124-preventive-predictive-maintenance-pdm)
+      5. [Total Productive Maintenance (TPM)](#125-total-productive-maintenance-tpm)
+      6. [Reliability Centered Maintenance (RCM)](#126-reliability-centered-maintenance-rcm)
+   3. [Main Predictive Maintenance Techniques](#13-main-predictive-maintenance-techniques)
+      1. [Infrared Thermography](#131-infrared-thermography)
+      2. [Vibration Analysis](#132-vibration-analysis)
+      3. [Oil Analysis](#133-oil-analysis)
+      4. [Industrial Ultrasound](#134-industrial-ultrasound)
+      5. [Magnetic Particles](#135-magnetic-particles)
+
+---
+
+## 1. Maintenance Types
+
+### 1.1. Corrective Maintenance (CM)
+
+#### 1.1.1. Emergency Corrective Action (ECM)
+
+It is the maintenance that is performed immediately when there is a failure or breakdown that prevents normal operation of equipment or system, aiming to restore the operation of the system as soon as possible.
+
+#### 1.1.2. Corrective Deferred Correction (DCM)
+
+Is maintenance that is performed when a failure or breakdown does not critically affect the operation of equipment or system, so that it can be scheduled in advance for repair so as not to impair production times or other factors.
+
+#### 1.1.3. Programmed Corrective Action (PCM)
+
+Maintenance that is performed in a pre-planned and scheduled manner, with the objective of correcting failures or breakdowns that are anticipated or known to occur at some future time.
+
+#### 1.1.4. Corrective Reactive Corrective (RCM)
+
+Maintenance that is performed immediately when a failure or breakdown occurs without prior planning with the objective of restoring the operation of the equipment or system.
+
+---
+
+### 1.2. Preventive Maintenance (PM)
+
+#### 1.2.1. Planned Preventive Maintenance (PPM)
+
+It is the maintenance that is performed in a planned and scheduled manner in order to prevent failures or breakdowns and maintain a good condition and operation of the equipment or systems.
+
+#### 1.2.2. Preventive Maintenance of Opportunity (MPO)
+
+It is the maintenance that is performed when an opportunity arises, as an example would be, when there is a scheduled production shutdown, you have the opportunity to perform preventive maintenance tasks.
+
+#### 1.2.3. Condition Based Preventive Maintenance (CBM)
+
+It is the maintenance that is performed based on the monitoring and analysis of the condition of equipment or systems, with the objective of preventing failures or failures.
+
+#### 1.2.4. Preventive Predictive Maintenance (PdM)
+
+It is the maintenance that is performed based on the prediction of the moment in which a failure or breakdown will occur, using monitoring techniques and analysis of the condition of the equipment or systems.
+
+#### 1.2.5. Total Productive Maintenance (TPM)
+
+It is a maintenance strategy that seeks to maximize the efficiency of equipment and systems through the participation of all personnel of the organization.
+
+#### 1.2.6. Reliability Centered Maintenance (RCM)
+
+It is a maintenance methodology that focuses on identifying and addressing the most critical failure modes of equipment or systems with the objective of improving their reliability and availability.
+
+---
+
+### 1.3. Main Predictive Maintenance Techniques
+
+#### 1.3.1. Infrared Thermography
+
+A technique that uses infrared cameras to detect and analyze temperature patterns in equipment and systems in order to identify potential problems.
+
+#### 1.3.2. Vibration Analysis
+
+A technique that uses vibration sensors to monitor and analyze the vibration behavior of equipment in order to detect mechanical problems.
+
+#### 1.3.3. Oil Analysis
+
+A technique that uses the analysis of oil samples to determine the condition of lubricated components in order to identify wear or contamination problems.
+
+#### 1.3.4. Industrial Ultrasound
+
+A technique that uses high frequency sound waves to detect and analyze equipment and system problems, such as leaks, wear or electrical problems.
+
+#### 1.3.5. Magnetic Particles
+
+A technique that uses the application of magnetic particles on the surface of a component in order to detect defects or discontinuities in the material.
