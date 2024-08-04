@@ -1,4 +1,5 @@
 # Table of Contents
+
 1. [Maintenance Types](#1-maintenance-types)
    1. [Corrective Maintenance (CM)](#11-corrective-maintenance-cm)
       1. [Emergency Corrective Action (ECM)](#111-emergency-corrective-action-ecm)
@@ -28,6 +29,13 @@
       7. [Safety and Environment](#147-safety-and-environment)
       8. [TPM in Administrative Areas](#148-tpm-in-administrative-areas)
    5. [OEE in TPM](#15-oee-in-tpm)
+   6. [The 6 Big Losses of TPM](#16-the-6-big-losses-of-tpm)
+      1. [Equipment Failures](#161-equipment-failures)
+      2. [Machine Setup Time](#162-machine-setup-time)
+      3. [Minor Stoppages](#163-minor-stoppages)
+      4. [Reduced Operating Speed](#164-reduced-operating-speed)
+      5. [Process Defects](#165-process-defects)
+      6. [Start-up Losses, Changeovers](#166-start-up-losses-changeovers)
 
 ---
 
@@ -141,8 +149,34 @@ Focuses on extending TPM principles and practices in administrative and support 
 
 ---
 
-### 1.5 OEE in TPM
+### 1.5. OEE in TPM
 
 OEE stands for "Overall Equipment Efficiency".
 
 OEE is a key metric in TPM, since it allows measuring the overall efficiency of equipment and processes, considering factors such as availability, performance and quality. This metric helps to identify and prioritize the main losses and opportunities for improvement, with the objective of increasing the organization's productivity and competitiveness.
+
+### 1.6. The 6 big losses of TPM
+
+#### 1.6.1. Equipment failures
+
+Unexpected shutdowns or equipment malfunctions due to mechanical, electrical or other defects. These failures disrupt production and require time for repair.
+
+#### 1.6.2. Machine setup time
+
+The time required to set up or calibrate the machine before starting a production run, especially when product types or product specifications are changed.
+
+#### 1.6.3. Minor Stoppages
+
+Frequent, brief stoppages that are not caused by serious faults, but affect overall efficiency. They may be due to problems such as minor jams or quick adjustments.
+
+#### 1.6.4. Reduced operating speed
+
+Operation of the machine at less than optimum speed. This may be due to maintenance problems, worn parts, or incorrect settings.
+
+#### 1.6.5. Process defects
+
+Production of defective or out-of-specification products due to failures in the manufacturing process, resulting in rework or discarded products.
+
+#### 1.6.6. Start-up losses, changeovers
+
+Time and resources lost during production start-up and when changes in configuration or product type are made. Includes time required for equipment to reach optimum performance after a shutdown or adjustment.
