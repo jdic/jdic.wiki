@@ -37,14 +37,14 @@
       5. [Process Defects](#165-process-defects)
       6. [Start-up Losses, Changeovers](#166-start-up-losses-changeovers)
    7. [Basic Forms for the Administration and Control of Industrial Maintenance](#17-basic-forms-for-the-administration-and-control-of-industrial-maintenance)
-      1. [Bitácora de Mantenimiento](#171-bitacora-de-mantenimiento)
-      2. [Historial de Mantenimiento](#172-historial-de-mantenimiento)
-      3. [Ficha Técnica de Máquina](#173-ficha-tecnica-de-maquina)
-      4. [Solicitud de Trabajo](#174-solicitud-de-trabajo)
-      5. [Orden de Trabajo](#175-orden-de-trabajo)
+      1. [Maintenance Logbook](#171-bitacora-de-mantenimiento)
+      2. [Maintenance History](#172-historial-de-mantenimiento)
+      3. [Machine Data Sheet](#173-ficha-tecnica-de-maquina)
+      4. [Work Request](#174-solicitud-de-trabajo)
+      5. [Work order](#175-orden-de-trabajo)
       6. [Check List](#176-check-list)
-      7. [Procedimiento de Mantenimiento](#177-procedimiento-de-mantenimiento)
-      8. [Plan Maestro de Mantenimiento](#178-plan-maestro-de-mantenimiento)
+      7. [Maintenance Procedure](#177-procedimiento-de-mantenimiento)
+      8. [Maintenance Master Plan](#178-plan-maestro-de-mantenimiento)
    8. [5S](#18-5s)
       1. [Seiri (Classification)](#181-seiri-classification)
       2. [Seiton (Order)](#182-seiton-order)
@@ -208,38 +208,37 @@ Time and resources lost during production start-up and when changes in configura
 
 ### 1.8. Basic forms for the administration and control of industrial maintenance
 
-#### 1.7.1 Bitácora de mantenimiento
+#### 1.7.1 Maintenance Logbook
 
-Se utiliza para registrar de manera cronológica todas las actividades de mantenimiento realizadas en un equipo o sistema, incluyendo información como fecha, descripción de la tarea, personal involucrado, repuestos utilizados, etc.
+Used to chronologically record all maintenance activities performed on a piece of equipment or system, including information such as date, task description, personnel involved, spare parts used, etc.
 
-#### 1.7.2 Historial de mantenimiento
+#### 1.7.2 Maintenance History
 
-Se utiliza para llevar un registro detallado de todas las intervenciones de mantenimiento realizadas en un equipo o sistema a lo largo del tiempo, con el fin de analizar su comportamiento y planificar acciones futuras.
+It is used to keep a detailed record of all maintenance interventions performed on a piece of equipment or system over time, in order to analyze its behavior and plan future actions.
 
-#### 1.7.3 Ficha técnica de máquina
+#### 1.7.3 Machine Data Sheet
 
-Se utiliza para recopilar y documentar la información técnica relevante de un equipo o sistema, como características, especificaciones, manuales, planos, etc., con el objetivo de facilitar su mantenimiento y operación.
+Used to collect and document the relevant technical information of an equipment or system, such as characteristics, specifications, manuals, drawings, etc., in order to facilitate its maintenance and operation.
 
-#### 1.7.4 Solicitud de trabajo
+#### 1.7.4 Work Request
 
-Se utiliza para registrar y comunicar la necesidad de realizar una tarea de mantenimiento, ya sea correctiva o preventiva, incluyendo información como equipo, problema, prioridad, etc.
+It is used to record and communicate the need to perform a maintenance task, either corrective or preventive, including information such as equipment, problem, priority, etc.
 
-#### 1.7.5 Orden de trabajo
+#### 1.7.5 Work order
 
-Se utiliza para planificar, programar y controlar la ejecución de las tareas de mantenimiento, incluyendo información como equipo, tarea, personal, repuestos, tiempos, etc.
+Used to plan, schedule and control the execution of maintenance tasks, including information such as equipment, task, personnel, spare parts, time, etc.
 
 #### 1.7.6 Check list
 
-Se utiliza para verificar el cumplimiento de actividades o procedimientos de mantenimiento, a través de una lista de puntos a revisar, con el fin de asegurar la calidad y eficacia de las intervenciones.
+It is used to verify compliance with maintenance activities or procedures, through a list of items to be checked, in order to ensure the quality and effectiveness of the interventions.
 
-#### 1.7.7 Procedimiento de mantenimiento
+#### 1.7.7 Maintenance Procedure
 
-Se utiliza para documentar de manera detallada los pasos a seguir para realizar una tarea de mantenimiento específica, con el objetivo de estandarizar y mejorar la ejecución de las actividades.
+It is used to document in detail the steps to be followed to perform a specific maintenance task, with the objective of standardizing and improving the execution of the activities.
 
-#### 1.7.8 Plan maestro de mantenimiento
+#### 1.7.8 Maintenance Master Plan
 
-Se utiliza para programar y coordinar todas las actividades de mantenimiento preventivo y predictivo de una planta o empresa, con el fin de optimizar la utilización de recursos y mejorar la disponibilidad de los equipos.
-
+It is used to schedule and coordinate all preventive and predictive maintenance activities of a plant or company, in order to optimize the use of resources and improve equipment availability.
 ---
 
 ### 1.8. 5S
