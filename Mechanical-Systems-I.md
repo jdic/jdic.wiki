@@ -18,6 +18,16 @@
       3. [Oil Analysis](#133-oil-analysis)
       4. [Industrial Ultrasound](#134-industrial-ultrasound)
       5. [Magnetic Particles](#135-magnetic-particles)
+   4. [TPM Pillars](#14-tpm-pillars)
+      1. [Focused Improvement (Kobetzu Kaizen)](#141-focused-improvement-kobetzu-kaizen)
+      2. [Autonomous Maintenance (Jishu Hozen)](#142-autonomous-maintenance-jishu-hozen)
+      3. [Planned Maintenance (Keikaku Hozen)](#143-planned-maintenance-keikaku-hozen)
+      4. [Quality Maintenance (Hinshitsu Hozen)](#144-quality-maintenance-hinshitsu-hozen)
+      5. [Early Management](#145-early-management)
+      6. [Training and Education](#146-training-and-education)
+      7. [Safety and Environment](#147-safety-and-environment)
+      8. [TPM in Administrative Areas](#148-tpm-in-administrative-areas)
+   5. [OEE in TPM](#15-oee-in-tpm)
 
 ---
 
@@ -92,3 +102,47 @@ A technique that uses high frequency sound waves to detect and analyze equipment
 #### 1.3.5. Magnetic Particles
 
 A technique that uses the application of magnetic particles on the surface of a component in order to detect defects or discontinuities in the material.
+
+---
+
+### 1.4. TPM Pillars
+
+#### 1.4.1. Focused Improvement (Kobetzu Kaizen)
+
+Focuses on the continuous improvement of processes and equipment, through the participation of all personnel, with the objective of eliminating major losses and increasing efficiency.
+
+#### 1.4.2. Autonomous Maintenance (Jishu Hozen)
+
+Focuses on involving operators in the care and basic maintenance of the equipment they operate, in order to prevent system failures and maintain optimum operating conditions.
+
+#### 1.4.3. Planned Maintenance (Keikaku Hozen)
+
+It focuses on the planning and scheduling of maintenance activities, with the objective of improving the reliability and availability of equipment.
+
+#### 1.4.4. Quality Maintenance (Hinshitsu Hozen)
+
+Focuses on ensuring product quality through preventive and predictive maintenance of equipment, in order to avoid defects and quality problems.
+
+#### 1.4.5. Early Management
+
+It focuses on the design and development of new equipment and processes, with the objective of incorporating from the beginning the best practices of maintenance and reliability.
+
+#### 1.4.6. Training and Education
+
+Focuses on training and development of personal skills, in order to improve their competencies and participation in maintenance activities.
+
+#### 1.4.7. Safety and Environment
+
+Focuses on the promotion of a safety culture and the implementation of environmentally friendly practices, with the objective of preventing accidents and minimizing environmental impact.
+
+#### 1.4.8. TPM in Administrative Areas
+
+Focuses on extending TPM principles and practices in administrative and support areas of the organization, in order to improve efficiency and quality of services.
+
+---
+
+### 1.5 OEE in TPM
+
+OEE stands for "Overall Equipment Efficiency".
+
+OEE is a key metric in TPM, since it allows measuring the overall efficiency of equipment and processes, considering factors such as availability, performance and quality. This metric helps to identify and prioritize the main losses and opportunities for improvement, with the objective of increasing the organization's productivity and competitiveness.
