@@ -239,6 +239,7 @@ It is used to document in detail the steps to be followed to perform a specific 
 #### 1.7.8 Maintenance Master Plan
 
 It is used to schedule and coordinate all preventive and predictive maintenance activities of a plant or company, in order to optimize the use of resources and improve equipment availability.
+
 ---
 
 ### 1.8. 5S
