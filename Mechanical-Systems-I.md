@@ -36,6 +36,31 @@
       4. [Reduced Operating Speed](#164-reduced-operating-speed)
       5. [Process Defects](#165-process-defects)
       6. [Start-up Losses, Changeovers](#166-start-up-losses-changeovers)
+   7. [Basic Forms for the Administration and Control of Industrial Maintenance](#17-basic-forms-for-the-administration-and-control-of-industrial-maintenance)
+      1. [Bitácora de Mantenimiento](#171-bitacora-de-mantenimiento)
+      2. [Historial de Mantenimiento](#172-historial-de-mantenimiento)
+      3. [Ficha Técnica de Máquina](#173-ficha-tecnica-de-maquina)
+      4. [Solicitud de Trabajo](#174-solicitud-de-trabajo)
+      5. [Orden de Trabajo](#175-orden-de-trabajo)
+      6. [Check List](#176-check-list)
+      7. [Procedimiento de Mantenimiento](#177-procedimiento-de-mantenimiento)
+      8. [Plan Maestro de Mantenimiento](#178-plan-maestro-de-mantenimiento)
+   8. [5S](#18-5s)
+      1. [Seiri (Classification)](#181-seiri-classification)
+      2. [Seiton (Order)](#182-seiton-order)
+      3. [Seiso (Cleanliness)](#183-seiso-cleanliness)
+      4. [Seiketsu (Standardization)](#184-seiketsu-standardization)
+      5. [Shitsuke (Discipline)](#185-shitsuke-discipline)
+   9. [Lubricants](#19-lubricants)
+      1. [Base Oil](#191-base-oil)
+      2. [Thickener](#192-thickener)
+      3. [Additives](#193-additives)
+         1. [Antioxidants](#1931-antioxidants)
+         2. [Anticorrosives](#1932-anticorrosives)
+         3. [Extreme Pressure Enhancers](#1933-extreme-pressure-enhancers)
+         4. [Thickeners](#1934-thickeners)
+         5. [Adhesion Agents](#1935-adhesion-agents)
+
 
 ---
 
@@ -180,3 +205,85 @@ Production of defective or out-of-specification products due to failures in the 
 #### 1.6.6. Start-up losses, changeovers
 
 Time and resources lost during production start-up and when changes in configuration or product type are made. Includes time required for equipment to reach optimum performance after a shutdown or adjustment.
+
+### 1.8. Basic forms for the administration and control of industrial maintenance
+
+#### 1.7.1 Bitácora de mantenimiento
+
+Se utiliza para registrar de manera cronológica todas las actividades de mantenimiento realizadas en un equipo o sistema, incluyendo información como fecha, descripción de la tarea, personal involucrado, repuestos utilizados, etc.
+
+#### 1.7.2 Historial de mantenimiento
+
+Se utiliza para llevar un registro detallado de todas las intervenciones de mantenimiento realizadas en un equipo o sistema a lo largo del tiempo, con el fin de analizar su comportamiento y planificar acciones futuras.
+
+#### 1.7.3 Ficha técnica de máquina
+
+Se utiliza para recopilar y documentar la información técnica relevante de un equipo o sistema, como características, especificaciones, manuales, planos, etc., con el objetivo de facilitar su mantenimiento y operación.
+
+#### 1.7.4 Solicitud de trabajo
+
+Se utiliza para registrar y comunicar la necesidad de realizar una tarea de mantenimiento, ya sea correctiva o preventiva, incluyendo información como equipo, problema, prioridad, etc.
+
+#### 1.7.5 Orden de trabajo
+
+Se utiliza para planificar, programar y controlar la ejecución de las tareas de mantenimiento, incluyendo información como equipo, tarea, personal, repuestos, tiempos, etc.
+
+#### 1.7.6 Check list
+
+Se utiliza para verificar el cumplimiento de actividades o procedimientos de mantenimiento, a través de una lista de puntos a revisar, con el fin de asegurar la calidad y eficacia de las intervenciones.
+
+#### 1.7.7 Procedimiento de mantenimiento
+
+Se utiliza para documentar de manera detallada los pasos a seguir para realizar una tarea de mantenimiento específica, con el objetivo de estandarizar y mejorar la ejecución de las actividades.
+
+#### 1.7.8 Plan maestro de mantenimiento
+
+Se utiliza para programar y coordinar todas las actividades de mantenimiento preventivo y predictivo de una planta o empresa, con el fin de optimizar la utilización de recursos y mejorar la disponibilidad de los equipos.
+
+---
+
+### 1.8. 5S
+
+5S is a work methodology originated in Japan that focuses on the organization, cleanliness and standardization of the workplace, with the objective of improving efficiency, quality and safety.
+
+#### 1.8.1 Seiri (Classification)
+
+It consists of separating what is necessary from what is unnecessary, eliminating everything that is not required to carry out the activities.
+
+#### 1.8.2 Seiton (Order)
+
+Consists of organizing and locating the necessary elements in an adequate manner, in such a way that they are easily identifiable and accessible.
+
+#### 1.8.3 Seiso (Cleanliness)
+
+Consists of keeping the workplace clean and in good condition, eliminating dirt, dust and clutter.
+
+#### 1.8.4 Seiketsu (Standardization)
+
+Consists of establishing and maintaining standards of organization, order and cleanliness, in order to preserve the improvements achieved.
+
+#### 1.8.5 Shitsuke (Discipline)
+
+Consists of fostering the habit and self-discipline to comply with established procedures and standards, through training and staff commitment.
+
+---
+
+### 1.9 Lubricants
+
+#### 1.9.1 Base oil
+
+It is the main component of grease, which provides lubrication and protection to the surfaces in contact. It can be of mineral, synthetic or vegetable origin, and is responsible for reducing friction and wear between moving parts.
+
+#### 1.9.2 Thickener
+
+This is the component that gives grease its semi-solid or pasty consistency. It is usually metal soaps (such as lithium, calcium or sodium) or other organic compounds. The thickener helps to hold the grease in place, preventing it from running off or separating from surfaces.
+
+#### 1.9.3 Additives
+
+Chemical substances added to grease to improve its properties and performance. Some examples of additives are:
+
+- Antioxidants: Prevent degradation of grease by oxidation.
+- Anticorrosives: protect against metal corrosion.
+- Extreme pressure enhancers: They increase the ability to withstand high loads.
+- Thickeners: Modify the consistency of grease.
+- Adhesion agents: Improve the grease's ability to adhere to surfaces.
